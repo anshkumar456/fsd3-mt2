@@ -5,7 +5,7 @@ import SubmitComplaint from "./pages/SubmitComplaint.jsx";
 import Complaints from "./pages/Complaints.jsx";
 import ComplaintDetails from "./pages/ComplaintDetails.jsx";
 
-// CHANGE THESE before submitting
+
 const STUDENT_NAME = "ansh kumar yaadav";
 const ROLL_NUMBER = "2500320100223";
 
