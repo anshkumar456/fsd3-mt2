@@ -6,8 +6,8 @@ import Complaints from "./pages/Complaints.jsx";
 import ComplaintDetails from "./pages/ComplaintDetails.jsx";
 
 // CHANGE THESE before submitting
-const STUDENT_NAME = "Your Name";
-const ROLL_NUMBER = "Your Roll Number";
+const STUDENT_NAME = "ansh kumar yaadav";
+const ROLL_NUMBER = "2500320100223";
 
 export default function App() {
   return (
@@ -22,7 +22,9 @@ export default function App() {
           <Route path="*" element={<p>Page not found.</p>} />
         </Routes>
       </main>
-      <footer>{STUDENT_NAME}, {ROLL_NUMBER}</footer>
+      <footer>
+        {STUDENT_NAME}, {ROLL_NUMBER}
+      </footer>
     </>
   );
 }
